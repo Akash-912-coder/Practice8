@@ -1,0 +1,177 @@
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    width: 100%;
+    height: 100vh;
+    box-sizing: border-box;
+    margin: 0;
+}
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;
+    position: relative;
+}
+
+.logo{
+    display: flex;
+    justify-content: start;
+    margin: 15px 10px;
+    font-size: larger;
+    font-weight: bold;
+    color: rgb(33, 33, 147);
+}
+.list{
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+}
+.list ul{
+    display: flex;
+    justify-content: center;
+    gap:25px;
+    list-style: none;
+}
+ .Username{
+    width: 100px;
+    padding: 6px;
+    font-size: 16px;
+    font-weight: bold;
+    color: blue;
+    border-radius: 5px;
+    border: none;
+}
+.hamburger{
+    display: none;
+    cursor: pointer;
+    border: none;
+    background: transparent;
+}
+.hamburger span{
+    display: block;
+    width: 25px;
+    height: 3px;
+    background: black;
+    margin: 5px;
+}
+
+.close{
+    position: absolute;
+    top: 15px;
+    right: 20px;
+   display: none;
+    z-index: 102;
+    cursor: pointer;
+    
+}
+.section{
+    min-height: 80vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+.text{
+    box-sizing: border-box;
+    width: 500px;
+    min-height: auto;
+    
+    padding: 5px;
+}
+#btn{
+    background-color: rgb(61, 174, 174);
+    padding: opx opx 20px;
+    margin-top: -15px;
+    color: white;
+}
+.img{
+    box-sizing: border-box;
+    width: 500px;
+    height: 100%;
+    
+}
+.img img{
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+
+
+
+@media (max-width:568px) {
+    .navbar{
+        flex-direction: row;
+    }
+    .list ul{
+      display: flex;
+    }
+    .section{
+        flex-direction: column;
+        
+    }
+    .img{
+        width: 100%;
+        height: auto;
+    }
+    .img img{
+        width: 100%;
+        height: auto;
+        
+    }
+    .text{
+        width: 100%;
+        height: auto; 
+    }
+   
+}
+@media (max-width:768px){
+    .navbar{
+        display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .hamburger{
+        display: flex;
+        flex-direction: column;
+        z-index: 101;
+    }
+    .list{
+        position: absolute;
+        top: 0;
+        right: 0;
+        width: 65%;
+        height: 100vh;
+        background: black;
+       
+        z-index: 100;
+        display: none;
+        flex-direction: column;
+    }
+    .hamburger:focus ~ .list{
+        display: flex;
+    }
+    .hamburger:focus ~ .close {
+        display: block;
+    }
+    
+    .list ul{
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        height: 100%;
+        gap: 20px;
+    }
+    .list ul li{
+        color: white;
+        list-style: none;
+    }
+
+}
